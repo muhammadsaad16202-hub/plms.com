@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login | Pak Land Model School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="section">
+    <div class="container">
+      <div class="card login-card reveal in-view">
+        <img class="login-logo" src="logo.jpg?v=3" alt="Pak Land Model School logo" />
+        <h3>Admin Login</h3>
+        <p>Only authorized school admin can access admission records.</p>
+        <form id="loginForm" class="form-grid single-col">
+          <label>
+            Username
+            <input type="text" name="username" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required />
+          </label>
+          <button class="btn primary" type="submit">Login</button>
+          <a href="/" class="btn ghost text-center">Back to Website</a>
+        </form>
+        <p id="loginMsg" class="status"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>
+
+
+
+

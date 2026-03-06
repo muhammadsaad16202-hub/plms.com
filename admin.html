@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Dashboard | Pak Land Model School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <img class="logo" src="logo.jpg?v=3" alt="Pak Land Model School logo" />
+        <div>
+          <h1>Pak Land Model School</h1>
+          <p>School Dashboard</p>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Main Site</a>
+        <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container reveal in-view">
+      <h3>Admission Requests</h3>
+      <p>All admission requests submitted from the website database are shown here.</p>
+
+      <div class="admin-actions">
+        <button id="refreshBtn" class="btn ghost" type="button">Refresh</button>
+        <button id="exportBtn" class="btn primary" type="button">Export CSV</button>
+        <button id="clearBtn" class="btn danger" type="button">Clear All</button>
+      </div>
+
+      <div class="table-wrap card">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Date/Time</th>
+              <th>Student Name</th>
+              <th>Father Name</th>
+              <th>DOB</th>
+              <th>Class</th>
+              <th>Phone</th>
+              <th>Address</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody id="admissionsBody"></tbody>
+        </table>
+      </div>
+      <p id="adminStatus" class="status"></p>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
+
+

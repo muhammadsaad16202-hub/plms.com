@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pak Land Model School KSK Swabi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <img class="logo" src="logo.jpg?v=3" alt="Pak Land Model School logo" />
+        <div>
+          <h1>Pak Land Model School</h1>
+          <p>KSK Swabi</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#admission">Admission</a>
+        <a href="#classes">Classes</a>
+        <a href="#uniforms">Uniforms</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Future Starts Here</p>
+          <h2>Quality Education in KSK Swabi</h2>
+          <p>
+            Welcome to Pak Land Model School. We provide a strong academic base,
+            discipline, and modern learning support for every child.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#admission">Apply for Admission</a>
+            <a class="btn ghost" href="#classes">View Classes</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Experienced Faculty</li>
+            <li>Playgroup to Matric</li>
+            <li>Science & Computer Labs</li>
+            <li>Safe and Supportive Campus</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="admission" class="section">
+      <div class="container">
+        <h3>Admission Form</h3>
+        <p>Fill this form to request admission. Our office will contact you shortly.</p>
+
+        <form id="admissionForm" class="card form-grid">
+          <label>
+            Student Name
+            <input type="text" name="studentName" required />
+          </label>
+          <label>
+            Father Name
+            <input type="text" name="fatherName" required />
+          </label>
+          <label>
+            Date of Birth
+            <input type="date" name="dob" required />
+          </label>
+          <label>
+            Class Applying For
+            <select name="applyingClass" required>
+              <option value="">Select Class</option>
+              <option>Playgroup</option>
+              <option>Nursery</option>
+              <option>Prep</option>
+              <option>Class 1</option>
+              <option>Class 2</option>
+              <option>Class 3</option>
+              <option>Class 4</option>
+              <option>Class 5</option>
+              <option>Class 6</option>
+              <option>Class 7</option>
+              <option>Class 8</option>
+              <option>Class 9</option>
+              <option>Class 10</option>
+            </select>
+          </label>
+          <label>
+            Parent Phone
+            <input type="tel" name="phone" placeholder="03XXXXXXXXX" required />
+          </label>
+          <label>
+            Address
+            <input type="text" name="address" required />
+          </label>
+          <label class="full">
+            Additional Notes
+            <textarea name="notes" rows="4"></textarea>
+          </label>
+          <button type="submit" class="btn primary full">Submit Admission Request</button>
+        </form>
+        <p id="admissionMsg" class="status"></p>
+      </div>
+    </section>
+
+    <section id="classes" class="section alt">
+      <div class="container">
+        <h3>Classes Offered</h3>
+        <div class="cards three">
+          <article class="card">
+            <h4>Junior Section</h4>
+            <p>Playgroup, Nursery, Prep with activity-based learning.</p>
+          </article>
+          <article class="card">
+            <h4>Primary Section</h4>
+            <p>Class 1 to Class 5 with focus on core fundamentals.</p>
+          </article>
+          <article class="card">
+            <h4>Middle & Secondary</h4>
+            <p>Class 6 to Class 10, board exam preparation and guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="uniforms" class="section">
+      <div class="container">
+        <h3>School Uniforms Purchase</h3>
+        <p>Order uniforms online and confirm via WhatsApp.</p>
+
+        <form id="uniformForm" class="card form-grid">
+          <label>
+            Student Name
+            <input type="text" name="uName" required />
+          </label>
+          <label>
+            Class
+            <input type="text" name="uClass" required />
+          </label>
+          <label>
+            Size
+            <select name="uSize" required>
+              <option value="">Select Size</option>
+              <option>20</option>
+              <option>22</option>
+              <option>24</option>
+              <option>26</option>
+              <option>28</option>
+              <option>30</option>
+              <option>32</option>
+              <option>34</option>
+              <option>36</option>
+            </select>
+          </label>
+          <label>
+            Quantity
+            <input type="number" name="uQty" min="1" value="1" required />
+          </label>
+          <button type="submit" class="btn primary full">Place Uniform Order</button>
+        </form>
+        <p id="uniformMsg" class="status"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h3>Contact</h3>
+        <p>Pak Land Model School, KSK Swabi</p>
+        <p>Phone: 03XX-XXXXXXX</p>
+      </div>
+    </section>
+  </main>
+
+  <button id="chatToggle" class="chat-toggle">AI Help</button>
+  <div id="chatWidget" class="chat-widget" aria-hidden="true">
+    <div class="chat-head">
+      <h4>School AI Assistant</h4>
+      <button id="chatClose" aria-label="Close">x</button>
+    </div>
+    <div id="chatBody" class="chat-body">
+      <p class="bot">Assalam-o-Alaikum! Ask me about admissions, classes, or uniforms.</p>
+    </div>
+    <form id="chatForm" class="chat-input">
+      <input id="chatText" type="text" placeholder="Type your question..." required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <a class="whatsapp-float" target="_blank" rel="noopener" href="https://wa.me/923000000000?text=Assalam-o-Alaikum%2C%20I%20need%20information%20about%20Pak%20Land%20Model%20School">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
